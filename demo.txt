@@ -1,2 +1,2 @@
 demo file
-hello from master branch
+ Hello from both the branches
